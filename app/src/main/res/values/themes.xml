@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Sistem_Informasi_Nilai_Siswa" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/dark_red</item>
+        <item name="colorSecondary">@color/black</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/gray</item>
+        <item name="android:statusBarColor">@color/dark_red_variant</item>
+    </style>
+
+    <style name="Theme.Sistem_Informasi_Nilai_Siswa" parent="Base.Theme.Sistem_Informasi_Nilai_Siswa" />
+</resources>

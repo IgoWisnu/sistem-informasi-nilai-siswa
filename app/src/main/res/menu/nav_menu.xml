@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_employee"
+            android:icon="@drawable/ic_person"
+            android:title="Data Pegawai" />
+        <item
+            android:id="@+id/nav_student"
+            android:icon="@drawable/ic_person"
+            android:title="Data Siswa" />
+        <item
+            android:id="@+id/nav_class"
+            android:icon="@drawable/ic_school"
+            android:title="Data Kelas" />
+        <item
+            android:id="@+id/nav_subject"
+            android:icon="@drawable/ic_school"
+            android:title="Mata Pelajaran" />
+    </group>
+</menu>
